@@ -1,0 +1,10 @@
+{
+  "desc": "聚合音源·全平台（一个文件导入全部平台，MusicFree / 洛雪LX 通用）",
+  "plugins": [
+    {
+      "name": "聚合音源·全平台（单文件）",
+      "url": "https://raw.githubusercontent.com/cuijw11/cjwbox/main/agg-music/allinone.js",
+      "version": "1.0.0"
+    }
+  ]
+}
