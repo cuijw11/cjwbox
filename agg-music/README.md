@@ -9,11 +9,21 @@
 ## 导入方式
 
 ### MusicFree（推荐）
-复制下面订阅地址，在 MusicFree 里「插件 → 从网络导入 / 订阅」粘贴即可一次装齐全部 18 个平台：
+复制下面订阅地址，在 MusicFree 里「插件 → 从网络导入 / 订阅」粘贴即可一次装齐全部 18 个平台。
+
+**国内直连 raw 慢或不通时，用加速版**（推荐国内用户）：
+
+```
+https://gh-proxy.com/https://raw.githubusercontent.com/cuijw11/cjwbox/main/agg-music/allinone-fast.json
+```
+
+网络能正常访问 raw.githubusercontent.com 时，用直连版：
 
 ```
 https://raw.githubusercontent.com/cuijw11/cjwbox/main/agg-music/allinone.json
 ```
+
+> 两个清单都含全部 18 个平台，只是插件地址不同：加速版每个插件 URL 都走 gh-proxy，直连版走 raw。按你的网络选一个即可。
 
 ### 洛雪音乐（LX Music）
 同样支持订阅 `allinone.json`，或在「音源设置 → 自定义音源」逐个填入单文件地址。
@@ -29,7 +39,8 @@ https://raw.githubusercontent.com/cuijw11/cjwbox/main/agg-music/allinone.js
 
 | 文件 | 说明 |
 |---|---|
-| `allinone.json` | 订阅清单，18 个平台逐一列出，可一键导入 |
+| `allinone.json` | 订阅清单（直连版），18 个平台逐一列出，可一键导入 |
+| `allinone-fast.json` | 订阅清单（国内加速版），所有插件 URL 走 gh-proxy |
 | `allinone.js` | 单文件聚合版，一个文件含全部 18 个平台 |
 | `mflx-all.json` | 单文件聚合版的订阅入口 |
 | `*.js` | 18 个平台的独立插件源码 |

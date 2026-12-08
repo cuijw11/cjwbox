@@ -1,0 +1,95 @@
+{
+  "desc": "全平台聚合音源 · 国内加速版（gh-proxy 加速 raw.githubusercontent.com，慢网/不通时用这份）",
+  "plugins": [
+    {
+      "name": "网易音乐",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/cuijw11/cjwbox/main/agg-music/wy.js",
+      "version": "2025.09.14"
+    },
+    {
+      "name": "酷狗音乐",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/cuijw11/cjwbox/main/agg-music/kg.js",
+      "version": "2025.10.01"
+    },
+    {
+      "name": "酷我音乐",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/cuijw11/cjwbox/main/agg-music/kw.js",
+      "version": "fixed-2026-11-29-v118"
+    },
+    {
+      "name": "QQ音乐",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/cuijw11/cjwbox/main/agg-music/qq.js",
+      "version": "fixed-2026-11-29-v118"
+    },
+    {
+      "name": "开心汽水",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/cuijw11/cjwbox/main/agg-music/qishui.js",
+      "version": "fixed-2026-11-29-v113"
+    },
+    {
+      "name": "碳酸氢钠",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/cuijw11/cjwbox/main/agg-music/carbonate.js",
+      "version": "1.0.0"
+    },
+    {
+      "name": "书音FM",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/cuijw11/cjwbox/main/agg-music/shuyinfm.js",
+      "version": "0.3.7-fixed-2026-11-29"
+    },
+    {
+      "name": "B站(新)",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/cuijw11/cjwbox/main/agg-music/bili2.js",
+      "version": "reco-fixed-2026-11-29-v124"
+    },
+    {
+      "name": "好听轻音乐",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/cuijw11/cjwbox/main/agg-music/qingyinyue.js",
+      "version": "1.0.2-mf"
+    },
+    {
+      "name": "皮狗DJ",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/cuijw11/cjwbox/main/agg-music/pigoudj.js",
+      "version": "1.0.2-mf"
+    },
+    {
+      "name": "呦呦DJ",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/cuijw11/cjwbox/main/agg-music/youyou.js",
+      "version": "1.0.2-mf"
+    },
+    {
+      "name": "听歌·酷我",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/cuijw11/cjwbox/main/agg-music/tingge.js",
+      "version": "1.0.1-mf"
+    },
+    {
+      "name": "喜马拉雅听书",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/cuijw11/cjwbox/main/agg-music/ximalaya.js",
+      "version": "1.0.1-mf"
+    },
+    {
+      "name": "听友听书",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/cuijw11/cjwbox/main/agg-music/tingyou.js",
+      "version": "1.0.1-mf"
+    },
+    {
+      "name": "蜻蜓FM听书",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/cuijw11/cjwbox/main/agg-music/qingting.js",
+      "version": "1.0.1-mf"
+    },
+    {
+      "name": "咪咕音乐",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/cuijw11/cjwbox/main/agg-music/migu4.js",
+      "version": "4.0.0-mf-serverparse"
+    },
+    {
+      "name": "声阅听书",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/cuijw11/cjwbox/main/agg-music/shengyue5.js",
+      "version": "5.0.0-auto"
+    },
+    {
+      "name": "聆听",
+      "url": "https://gh-proxy.com/https://raw.githubusercontent.com/cuijw11/cjwbox/main/agg-music/lingting3.js",
+      "version": "3.0.0-auto"
+    }
+  ]
+}
