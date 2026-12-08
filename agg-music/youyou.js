@@ -7,7 +7,7 @@
 'use strict';
 // MusicFree 插件沙箱不提供 Node 内置 http/https/Buffer，统一改用注入的 axios
 var axios = require('axios');
-var PROXY = 'https://raw.githubusercontent.com/cuijw11/cjwbox/main';
+var PROXY = 'https://raw.githubusercontent.com/cuijw11/cjwbox/main/agg-music';
 var SC = '';
 var UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36';
 // 源站图片直连常有 403/301，MusicFree artwork 统一走本站反代

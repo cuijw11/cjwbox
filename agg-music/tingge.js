@@ -7,7 +7,7 @@
 'use strict';
 // MusicFree 插件沙箱不提供 Node 内置 http/https/Buffer，统一改用注入的 axios
 var axios = require('axios');
-var PROXY = 'https://raw.githubusercontent.com/cuijw11/cjwbox/main';
+var PROXY = 'https://raw.githubusercontent.com/cuijw11/cjwbox/main/agg-music';
 var SC = '';
 var UA = 'Mozilla/5.0 (iPhone; CPU iPhone OS 15_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.0 Mobile/15E148 Safari/604.1';
 var UA_WEB = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36';

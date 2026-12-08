@@ -11,7 +11,7 @@ var axios = require('axios');
 var MOBILE = 'http://mobile.ximalaya.com';
 var M_HOST = 'https://m.ximalaya.com';
 var IMG = 'http://imagev2.xmcdn.com';
-var PROXY = 'https://raw.githubusercontent.com/cuijw11/cjwbox/main';
+var PROXY = 'https://raw.githubusercontent.com/cuijw11/cjwbox/main/agg-music';
 var SC = '';
 var UA = 'Mozilla/5.0 (Linux; Android 10; Mobile) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.120 Mobile Safari/537.36';
 

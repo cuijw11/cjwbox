@@ -7,7 +7,7 @@
  */
 'use strict';
 var axios = require('axios');
-var PROXY = 'https://raw.githubusercontent.com/cuijw11/cjwbox/main';
+var PROXY = 'https://raw.githubusercontent.com/cuijw11/cjwbox/main/agg-music';
 var SC = '';
 var UA = 'Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36';
 var UA_MIGU = 'Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 Chrome/120 Mobile Safari/537.36';
@@ -118,8 +118,7 @@ async function getMediaSource(musicItem, quality) {
   if (!songid) return null;
   var q = qualityParam(quality);
   var name = String(musicItem.title || musicItem.name || '');
-  var artist = fmtArtist(musicItem) || String(musicItem.artist || '');
-  // 直连 oiapi 取官方直链；高品失败自动回退 128k
+  var artist = String(musicItem.artist || '');
   var link = await resolveLink(songid[1], q, name, artist);
   if (!link && q !== '128k') link = await resolveLink(songid[1], '128k', name, artist);
   if (!link) return null;

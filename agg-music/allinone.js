@@ -3914,7 +3914,7 @@ var axios = require('axios');
 var HOST = 'www.htqyy.com';
 var AUDIO = 's1.htqyy.com';
 var IMG = 'i.htqyy.com';
-var PROXY = 'https://raw.githubusercontent.com/cuijw11/cjwbox/main';
+var PROXY = 'https://raw.githubusercontent.com/cuijw11/cjwbox/main/agg-music';
 var SC = '';
 var UA = 'Mozilla/5.0 (Linux; Android 11; Mobile) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.0.0 Mobile Safari/537.36';
 var DEFAULT_PIC = 'https://pic.rmb.bdstatic.com/bjh/user/default.png';
@@ -4104,7 +4104,7 @@ var axios = require('axios');
 
 var HOST = 'wap.pgdjz.com';
 var SITE = 'https://' + HOST;
-var PROXY = 'https://raw.githubusercontent.com/cuijw11/cjwbox/main';
+var PROXY = 'https://raw.githubusercontent.com/cuijw11/cjwbox/main/agg-music';
 var SC = '';
 var UA = 'Mozilla/5.0 (Linux; Android 13; SM-S9080) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36';
 // 源站图片直连常有 403/301，MusicFree artwork 统一走本站反代
@@ -4347,7 +4347,7 @@ __add((function(){
 'use strict';
 // MusicFree 插件沙箱不提供 Node 内置 http/https/Buffer，统一改用注入的 axios
 var axios = require('axios');
-var PROXY = 'https://raw.githubusercontent.com/cuijw11/cjwbox/main';
+var PROXY = 'https://raw.githubusercontent.com/cuijw11/cjwbox/main/agg-music';
 var SC = '';
 var UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36';
 // 源站图片直连常有 403/301，MusicFree artwork 统一走本站反代
@@ -4545,7 +4545,7 @@ __add((function(){
 'use strict';
 // MusicFree 插件沙箱不提供 Node 内置 http/https/Buffer，统一改用注入的 axios
 var axios = require('axios');
-var PROXY = 'https://raw.githubusercontent.com/cuijw11/cjwbox/main';
+var PROXY = 'https://raw.githubusercontent.com/cuijw11/cjwbox/main/agg-music';
 var SC = '';
 var UA = 'Mozilla/5.0 (iPhone; CPU iPhone OS 15_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/15.0 Mobile/15E148 Safari/604.1';
 var UA_WEB = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36';
@@ -4699,7 +4699,7 @@ var axios = require('axios');
 var MOBILE = 'http://mobile.ximalaya.com';
 var M_HOST = 'https://m.ximalaya.com';
 var IMG = 'http://imagev2.xmcdn.com';
-var PROXY = 'https://raw.githubusercontent.com/cuijw11/cjwbox/main';
+var PROXY = 'https://raw.githubusercontent.com/cuijw11/cjwbox/main/agg-music';
 var SC = '';
 var UA = 'Mozilla/5.0 (Linux; Android 10; Mobile) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/91.0.4472.120 Mobile Safari/537.36';
 
@@ -4930,7 +4930,7 @@ var API_HOSTS = [
   'https://appp.fdhtbz.cn/api/h5/listening'
 ];
 var REF = 'https://tingyou.fm/';
-var PROXY = 'https://raw.githubusercontent.com/cuijw11/cjwbox/main';
+var PROXY = 'https://raw.githubusercontent.com/cuijw11/cjwbox/main/agg-music';
 var SC = '';
 var UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.0.0 Mobile Safari/537.36';
 
@@ -5123,7 +5123,7 @@ var axios = require('axios');
 var WEBAPI = 'https://webapi.qtfm.cn';
 var SEARCH_API = 'https://search.qtfm.cn';
 var M_HOST = 'https://m.qingting.fm';
-var PROXY = 'https://raw.githubusercontent.com/cuijw11/cjwbox/main';
+var PROXY = 'https://raw.githubusercontent.com/cuijw11/cjwbox/main/agg-music';
 var SC = '';
 var UA = 'Mozilla/5.0 (Linux; Android 12) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36';
 
@@ -5337,7 +5337,7 @@ __add((function(){
  */
 'use strict';
 var axios = require('axios');
-var PROXY = 'https://raw.githubusercontent.com/cuijw11/cjwbox/main';
+var PROXY = 'https://raw.githubusercontent.com/cuijw11/cjwbox/main/agg-music';
 var SC = '';
 var UA = 'Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36';
 var UA_MIGU = 'Mozilla/5.0 (Linux; Android 13) AppleWebKit/537.36 Chrome/120 Mobile Safari/537.36';
@@ -5686,7 +5686,7 @@ __add((function(){
  */
 'use strict';
 var axios = require('axios');
-var PROXY = 'https://raw.githubusercontent.com/cuijw11/cjwbox/main';
+var PROXY = 'https://raw.githubusercontent.com/cuijw11/cjwbox/main/agg-music';
 var SC = '';
 var UA = 'Mozilla/5.0 (Linux; Android 12; Mobile) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36';
 
@@ -6040,7 +6040,7 @@ __add((function(){
  */
 'use strict';
 var axios = require('axios');
-var PROXY = 'https://raw.githubusercontent.com/cuijw11/cjwbox/main';
+var PROXY = 'https://raw.githubusercontent.com/cuijw11/cjwbox/main/agg-music';
 var SC = '';
 var UA = 'Mozilla/5.0 (Linux; Android 12; Mobile) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Mobile Safari/537.36';
 

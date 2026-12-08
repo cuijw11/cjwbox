@@ -13,7 +13,7 @@ var API_HOSTS = [
   'https://appp.fdhtbz.cn/api/h5/listening'
 ];
 var REF = 'https://tingyou.fm/';
-var PROXY = 'https://raw.githubusercontent.com/cuijw11/cjwbox/main';
+var PROXY = 'https://raw.githubusercontent.com/cuijw11/cjwbox/main/agg-music';
 var SC = '';
 var UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/118.0.0.0 Mobile Safari/537.36';
 

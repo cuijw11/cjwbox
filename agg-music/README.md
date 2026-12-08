@@ -1,6 +1,6 @@
 # 聚合音源（18 平台 · 开源干净版）
 
-一次导入 18 个音乐 / 听书平台的聚合音源，**不含任何自建服务器地址、口令或反代接口**，全部直连各平台公开接口。
+一次导入 18 个音乐 / 听书平台，**不含任何自建服务器地址、口令或反代接口**，全部直连各平台公开接口。
 
 ## 平台列表
 
@@ -9,19 +9,17 @@
 ## 导入方式
 
 ### MusicFree（推荐）
-复制下面这个订阅地址，在 MusicFree 里「插件 → 从网络导入 / 订阅」粘贴即可一次装齐全部 18 个平台：
+复制下面订阅地址，在 MusicFree 里「插件 → 从网络导入 / 订阅」粘贴即可一次装齐全部 18 个平台：
 
 ```
 https://raw.githubusercontent.com/cuijw11/cjwbox/main/agg-music/allinone.json
 ```
 
-如果想按平台单独导入，用 `allinone.json` 里每个平台对应的 `url`。
-
 ### 洛雪音乐（LX Music）
 同样支持订阅 `allinone.json`，或在「音源设置 → 自定义音源」逐个填入单文件地址。
 
 ### 单文件全平台
-`allinone.js` 是一个文件内含全部 18 个平台的聚合插件，可直接作为插件导入：
+`allinone.js` 是一个文件内含全部 18 个平台的聚合插件，可直接导入：
 
 ```
 https://raw.githubusercontent.com/cuijw11/cjwbox/main/agg-music/allinone.js
@@ -44,7 +42,7 @@ https://raw.githubusercontent.com/cuijw11/cjwbox/main/agg-music/allinone.js
 
 ## 换用自己的仓库
 
-如果你的 GitHub 用户名或仓库名与 `cuijw11/cjwbox` 不同，把仓库内所有 `raw.githubusercontent.com/cuijw11/cjwbox` 批量替换成你自己的 `raw.githubusercontent.com/用户名/仓库名` 即可（订阅 JSON 和 JS 里的 `srcUrl` 都需要改）。
+如果你的 GitHub 用户名或仓库名与 `cuijw11/cjwbox` 不同，把仓库内所有 `raw.githubusercontent.com/cuijw11/cjwbox` 批量替换成你自己的 `raw.githubusercontent.com/用户名/仓库名` 即可。
 
 ## 免责声明
 
