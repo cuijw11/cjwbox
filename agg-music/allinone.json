@@ -1,5 +1,5 @@
 {
-  "desc": "全平台聚合音源 · TVBox解密工具（开启 18 / 共 18 个平台，设为订阅可自动同步更新）",
+  "desc": "全平台聚合音源 · TVBox解密工具（开启 17 / 共 17 个平台，设为订阅可自动同步更新）",
   "plugins": [
     {
       "name": "网易音乐",
@@ -85,11 +85,6 @@
       "name": "声阅听书",
       "url": "https://raw.githubusercontent.com/cuijw11/cjwbox/main/agg-music/shengyue5.js",
       "version": "5.0.0-auto"
-    },
-    {
-      "name": "聆听",
-      "url": "https://raw.githubusercontent.com/cuijw11/cjwbox/main/agg-music/lingting3.js",
-      "version": "3.0.0-auto"
     }
   ]
 }
