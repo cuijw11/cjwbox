@@ -5,267 +5,267 @@
   "sites": [
     {
       "name": "🍒百度[短剧]",
-      "api": "https://cuijw11.github.io/cjwbox/py/myc2a6eac73f.py",
+      "api": "https://cuijw11.github.io/cjwbox/py/01_baidu_duanju.py",
       "type": 0
     },
     {
       "name": "👀 看么",
-      "api": "https://cuijw11.github.io/cjwbox/py/my2526885801.py",
+      "api": "https://cuijw11.github.io/cjwbox/py/02_kanme.py",
       "type": 0
     },
     {
       "name": "🦢 天鹅",
-      "api": "https://cuijw11.github.io/cjwbox/py/myd8a337461f.py",
+      "api": "https://cuijw11.github.io/cjwbox/py/03_tiane.py",
       "type": 0
     },
     {
       "name": "💿4K影院",
-      "api": "https://cuijw11.github.io/cjwbox/py/myb7439b2bb4.py",
+      "api": "https://cuijw11.github.io/cjwbox/py/04_4kyingyuan.py",
       "type": 0
     },
     {
       "name": "💿免扫网盘",
-      "api": "https://cuijw11.github.io/cjwbox/py/my7d28ff1e21.py",
+      "api": "https://cuijw11.github.io/cjwbox/py/05_miansaowangpan.py",
       "type": 0
     },
     {
       "name": "💿咕噜咕噜",
-      "api": "https://cuijw11.github.io/cjwbox/py/my622dab615a.py",
+      "api": "https://cuijw11.github.io/cjwbox/py/06_gulugulu.py",
       "type": 0
     },
     {
       "name": "💿剧圈圈",
-      "api": "https://cuijw11.github.io/cjwbox/py/my757b8fbd27.py",
+      "api": "https://cuijw11.github.io/cjwbox/py/07_juquanquan.py",
       "type": 0
     },
     {
       "name": "💿剧迷",
-      "api": "https://cuijw11.github.io/cjwbox/py/myd2c82394f2.py",
+      "api": "https://cuijw11.github.io/cjwbox/py/08_jumi.py",
       "type": 0
     },
     {
       "name": "💿雪糕TV",
-      "api": "https://cuijw11.github.io/cjwbox/py/my6949e886bb.py",
+      "api": "https://cuijw11.github.io/cjwbox/py/09_xuegaotv.py",
       "type": 0
     },
     {
       "name": "💿动漫共和国",
-      "api": "https://cuijw11.github.io/cjwbox/py/mye49a95a54a.py",
+      "api": "https://cuijw11.github.io/cjwbox/py/10_dongmangongheguo.py",
       "type": 0
     },
     {
       "name": "💿瓜子影视",
-      "api": "https://cuijw11.github.io/cjwbox/py/my962e486f79.py",
+      "api": "https://cuijw11.github.io/cjwbox/py/11_guaziyingshi.py",
       "type": 0
     },
     {
       "name": "🎸汽水[音乐]",
-      "api": "https://cuijw11.github.io/cjwbox/py/myc0ea5bf110.py",
+      "api": "https://cuijw11.github.io/cjwbox/py/12_qishui_yinyue.py",
       "type": 0
     },
     {
       "name": "📖飞卢[听书]",
-      "api": "https://cuijw11.github.io/cjwbox/py/my511bf7c981.py",
+      "api": "https://cuijw11.github.io/cjwbox/py/13_feilu_tingshu.py",
       "type": 0
     },
     {
       "name": "📖堇夏[听书]",
-      "api": "https://cuijw11.github.io/cjwbox/py/myfb970e0a4a.py",
+      "api": "https://cuijw11.github.io/cjwbox/py/14_jinxia_tingshu.py",
       "type": 0
     },
     {
       "name": "🐰贝乐虎[儿童]",
-      "api": "https://cuijw11.github.io/cjwbox/py/my3ae2a2c015.py",
+      "api": "https://cuijw11.github.io/cjwbox/py/15_beilehu_ertong.py",
       "type": 0
     },
     {
       "name": "💥移动4K[影院]",
-      "api": "https://cuijw11.github.io/cjwbox/py/my1dbbe31824.py",
+      "api": "https://cuijw11.github.io/cjwbox/py/16_yidong4k_yingyuan.py",
       "type": 0
     },
     {
       "name": "💥独播[影院]",
-      "api": "https://cuijw11.github.io/cjwbox/py/my2445d3e5d2.py",
+      "api": "https://cuijw11.github.io/cjwbox/py/17_dubo_yingyuan.py",
       "type": 0
     },
     {
       "name": "💥河豚[影院]",
-      "api": "https://cuijw11.github.io/cjwbox/py/my0117a6e5c9.py",
+      "api": "https://cuijw11.github.io/cjwbox/py/18_hetun_yingyuan.py",
       "type": 0
     },
     {
       "name": "💥剧踪[影院]",
-      "api": "https://cuijw11.github.io/cjwbox/py/my28dbba378a.py",
+      "api": "https://cuijw11.github.io/cjwbox/py/19_juzong_yingyuan.py",
       "type": 0
     },
     {
       "name": "💥橘汁[影院]",
-      "api": "https://cuijw11.github.io/cjwbox/py/my22a6b28c3a.py",
+      "api": "https://cuijw11.github.io/cjwbox/py/20_juzhi_yingyuan.py",
       "type": 0
     },
     {
       "name": "💥袋鼠[影院]",
-      "api": "https://cuijw11.github.io/cjwbox/py/my566a277071.py",
+      "api": "https://cuijw11.github.io/cjwbox/py/21_daishu_yingyuan.py",
       "type": 0
     },
     {
       "name": "💥采集[影院]",
-      "api": "https://cuijw11.github.io/cjwbox/py/myab3e9032c2.py",
+      "api": "https://cuijw11.github.io/cjwbox/py/22_caiji_yingyuan.py",
       "type": 0
     },
     {
       "name": "💥旺旺[影院]",
-      "api": "https://cuijw11.github.io/cjwbox/py/mye3cdda66bd.py",
+      "api": "https://cuijw11.github.io/cjwbox/py/23_wangwang_yingyuan.py",
       "type": 0
     },
     {
       "name": "💥天堂[影院]",
-      "api": "https://cuijw11.github.io/cjwbox/py/mybb5f39eb52.py",
+      "api": "https://cuijw11.github.io/cjwbox/py/24_tiantang_yingyuan.py",
       "type": 0
     },
     {
       "name": "💥华谊[影院]",
-      "api": "https://cuijw11.github.io/cjwbox/py/my4973bddab5.py",
+      "api": "https://cuijw11.github.io/cjwbox/py/25_huayi_yingyuan.py",
       "type": 0
     },
     {
       "name": "🍒星芽[短剧]",
-      "api": "https://cuijw11.github.io/cjwbox/py/myxy01xingya.py",
+      "api": "https://cuijw11.github.io/cjwbox/py/26_xingya_duanju.py",
       "type": 0
     },
     {
       "name": "🍒星星[短剧]",
-      "api": "https://cuijw11.github.io/cjwbox/py/myxy02xingxing.py",
+      "api": "https://cuijw11.github.io/cjwbox/py/27_xingxing_duanju.py",
       "type": 0
     },
     {
       "name": "🍒七星[短剧]",
-      "api": "https://cuijw11.github.io/cjwbox/py/my50385baf6c.py",
+      "api": "https://cuijw11.github.io/cjwbox/py/28_qixing_duanju.py",
       "type": 0
     },
     {
       "name": "🍒稀饭[短剧]",
-      "api": "https://cuijw11.github.io/cjwbox/py/my937fadf380.py",
+      "api": "https://cuijw11.github.io/cjwbox/py/29_xifan_duanju.py",
       "type": 0
     },
     {
       "name": "🍒好看[短剧]",
-      "api": "https://cuijw11.github.io/cjwbox/py/my1a99a833a6.py",
+      "api": "https://cuijw11.github.io/cjwbox/py/30_haokan_duanju.py",
       "type": 0
     },
     {
       "name": "🌸大全[戏曲]",
-      "api": "https://cuijw11.github.io/cjwbox/py/my35d4803047.py",
+      "api": "https://cuijw11.github.io/cjwbox/py/31_daquan_xiqu.py",
       "type": 0
     },
     {
       "name": "275[听书]",
-      "api": "https://cuijw11.github.io/cjwbox/py/myf00d5e7846.py",
+      "api": "https://cuijw11.github.io/cjwbox/py/32_275_tingshu.py",
       "type": 0
     },
     {
       "name": "🍒围观[短剧]",
-      "api": "https://cuijw11.github.io/cjwbox/py/my43f9cb5c78.py",
+      "api": "https://cuijw11.github.io/cjwbox/py/33_weiguan_duanju.py",
       "type": 0
     },
     {
       "name": "🍒七猫[短剧]",
-      "api": "https://cuijw11.github.io/cjwbox/py/my8c8d42a195.py",
+      "api": "https://cuijw11.github.io/cjwbox/py/34_qimao_duanju.py",
       "type": 0
     },
     {
       "name": "🍒星芽[短剧]",
-      "api": "https://cuijw11.github.io/cjwbox/py/myd11d4c3ea1.py",
+      "api": "https://cuijw11.github.io/cjwbox/py/35_xingya_duanju.py",
       "type": 0
     },
     {
       "name": "💥茉莉[影院]",
-      "api": "https://cuijw11.github.io/cjwbox/py/my3f8c1d92e4.py",
+      "api": "https://cuijw11.github.io/cjwbox/py/36_moli_yingyuan.py",
       "type": 0
     },
     {
       "name": "💥热播[影院]",
-      "api": "https://cuijw11.github.io/cjwbox/py/my5c1a7d93f2.py",
+      "api": "https://cuijw11.github.io/cjwbox/py/37_rebo_yingyuan.py",
       "type": 0
     },
     {
       "name": "💥剧圈[影院]",
-      "api": "https://cuijw11.github.io/cjwbox/py/my9b2d4f7a31.py",
+      "api": "https://cuijw11.github.io/cjwbox/py/38_juquan_yingyuan.py",
       "type": 0
     },
     {
       "name": "🌸欣赏[戏曲]",
-      "api": "https://cuijw11.github.io/cjwbox/py/my8a15067d18.py",
+      "api": "https://cuijw11.github.io/cjwbox/py/39_xinshang_xiqu.py",
       "type": 0
     },
     {
       "name": "💥新云[影院]",
-      "api": "https://cuijw11.github.io/cjwbox/py/my977bc1027b.py",
+      "api": "https://cuijw11.github.io/cjwbox/py/40_xinyun_yingyuan.py",
       "type": 0
     },
     {
       "name": "💥橘汁[影院]",
-      "api": "https://cuijw11.github.io/cjwbox/py/my54b6feaab4.py",
+      "api": "https://cuijw11.github.io/cjwbox/py/41_juzhi_yingyuan.py",
       "type": 0
     },
     {
       "name": "💥文才[影院]",
-      "api": "https://cuijw11.github.io/cjwbox/py/my5d5f7176e9.py",
+      "api": "https://cuijw11.github.io/cjwbox/py/42_wencai_yingyuan.py",
       "type": 0
     },
     {
       "name": "💥金牌[影院]",
-      "api": "https://cuijw11.github.io/cjwbox/py/mycfd90dbd5e.py",
+      "api": "https://cuijw11.github.io/cjwbox/py/43_jinpai_yingyuan.py",
       "type": 0
     },
     {
       "name": "💥母鸡[影院]",
-      "api": "https://cuijw11.github.io/cjwbox/py/my89bc6107cd.py",
+      "api": "https://cuijw11.github.io/cjwbox/py/44_muji_yingyuan.py",
       "type": 0
     },
     {
       "name": "💥网飞猫[影院]",
-      "api": "https://cuijw11.github.io/cjwbox/py/my7d4cfffc29.py",
+      "api": "https://cuijw11.github.io/cjwbox/py/45_wangfeimao_yingyuan.py",
       "type": 0
     },
     {
       "name": "📖听书世界[听书]",
-      "api": "https://cuijw11.github.io/cjwbox/py/my3b63b99205.py",
+      "api": "https://cuijw11.github.io/cjwbox/py/46_tingshushijie_tingshu.py",
       "type": 0
     },
     {
       "name": "🎸酷我[音乐]",
-      "api": "https://cuijw11.github.io/cjwbox/py/my3d2a1899bf.py",
+      "api": "https://cuijw11.github.io/cjwbox/py/47_kuwo_yinyue.py",
       "type": 0
     },
     {
       "name": "🎸爱听[音乐]",
-      "api": "https://cuijw11.github.io/cjwbox/py/my8a60c4f373.py",
+      "api": "https://cuijw11.github.io/cjwbox/py/48_aiting_yinyue.py",
       "type": 0
     },
     {
       "name": "💥金牌[影院]",
-      "api": "https://cuijw11.github.io/cjwbox/py/myd3f86ef46c.py",
+      "api": "https://cuijw11.github.io/cjwbox/py/49_jinpai_yingyuan.py",
       "type": 0
     },
     {
       "name": "💥影探[影院]",
-      "api": "https://cuijw11.github.io/cjwbox/py/my85e7183fa7.py",
+      "api": "https://cuijw11.github.io/cjwbox/py/50_yingtan_yingyuan.py",
       "type": 0
     },
     {
       "name": "💥糖豆[舞蹈]",
-      "api": "https://cuijw11.github.io/cjwbox/py/mye84da66321.py",
+      "api": "https://cuijw11.github.io/cjwbox/py/51_tangdou_wudao.py",
       "type": 0
     },
     {
       "name": "兔小贝2[儿童]",
-      "api": "https://cuijw11.github.io/cjwbox/py/myf8fd6a4e57.py",
+      "api": "https://cuijw11.github.io/cjwbox/py/52_tuxiaobei2_ertong.py",
       "type": 0
     },
     {
       "name": "兔小贝[儿童]",
-      "api": "https://cuijw11.github.io/cjwbox/py/my7dfbd8644d.py",
+      "api": "https://cuijw11.github.io/cjwbox/py/53_tuxiaobei_ertong.py",
       "type": 0
     }
   ]
